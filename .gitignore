@@ -12,6 +12,11 @@
 
 # testing
 /coverage
+/artifacts/
+
+# local visual QA
+/dev-server.log
+/dev-server-error.log
 
 # next.js
 /.next/
